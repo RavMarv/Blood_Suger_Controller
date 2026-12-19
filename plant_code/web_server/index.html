@@ -4,15 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ESP32 Plant</title>
+  <style>
+    body { background: #f4f7fa; color: #172638; font: 16px/1.5 system-ui, sans-serif }
+    main { max-width: 960px; margin: 24px auto; padding: 0 12px }
+    h1 { font-size: 1.5rem; margin: 0 }
+    section { background: white; border: 1px solid #d7dfe7; border-radius: 14px; padding: 16px; margin-top: 14px }
+    h2 { margin: 0; font-size: 1.1rem }
+    p { color: #526377; margin: 4px 0 10px; font-variant-numeric: tabular-nums }
+    .plot { position: relative; height: clamp(210px, 26vh, 320px) }
+  </style>
 </head>
 <body>
   <main>
     <h1>ESP32 Plant</h1>
-    <section aria-labelledby="plot-title">
-      <h2 id="plot-title">Simulated glucose (mg/dL) vs. time (min)</h2>
-      <p id="plot-status">Live measurements are not connected yet.</p>
-      <canvas id="glucose-plot" aria-labelledby="plot-title" hidden></canvas>
+    <p id="plot-status" role="status">Loading measurements...</p>
+    <section aria-labelledby="voltage-title">
+      <h2 id="voltage-title">Analog pin voltages</h2>
+      <p id="voltage-status"></p>
+      <div class="plot">
+        <canvas id="voltage-plot" aria-labelledby="voltage-title"></canvas>
+      </div>
+    </section>
+    <section aria-labelledby="insulin-title">
+      <h2 id="insulin-title">Insulin commands</h2>
+      <p id="insulin-status"></p>
+      <div class="plot">
+        <canvas id="insulin-plot" aria-labelledby="insulin-title"></canvas>
+      </div>
+    </section>
+    <section aria-labelledby="glucose-title">
+      <h2 id="glucose-title">Simulated patient glucose</h2>
+      <p id="glucose-status"></p>
+      <div class="plot">
+        <canvas id="glucose-plot" aria-labelledby="glucose-title"></canvas>
+      </div>
     </section>
   </main>
+  <script src="/chart.umd.min.js"></script>
+  <script src="/plot.js"></script>
 </body>
 </html>
