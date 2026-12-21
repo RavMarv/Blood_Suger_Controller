@@ -6,7 +6,6 @@ SSID = "Patient"
 PASSWORD = "very_secure"
 
 measurements = []
-adc_calibrated = False
 
 
 async def start_access_point():
@@ -40,16 +39,7 @@ async def serve(ip):
 
     @app.get("/measurements")
     async def get_measurements(request):
-        return {
-            "patient": config.PATIENT,
-            "active": config.ACTIVE_CONTROLLER,
-            "basal": config.BASAL,
-            "target": config.TARGET,
-            "pins": config.CONTROLLER_PINS,
-            "referencePin": config.REFERENCE_PIN,
-            "adcCalibrated": adc_calibrated,
-            "rows": measurements,
-        }
+        return measurements
 
     print("Open http://%s/ on your PC" % ip)
     await app.start_server(host=ip, port=80)
@@ -59,11 +49,7 @@ def stop_access_point():
     network.WLAN(network.WLAN.IF_AP).active(False)
 
 
-def add_measurement(seconds, volts, reference, rates, glucose):
-    measurements.append([
-        seconds, volts["P"], volts["PD"], volts["PID"], reference,
-        round(rates["P"], 3), round(rates["PD"], 3), round(rates["PID"], 3),
-        glucose,
-    ])
+def add_measurement(time_min, glucose):
+    measurements.append([time_min, glucose])
     if len(measurements) > config.HISTORY_SIZE:
         measurements.pop(0)
