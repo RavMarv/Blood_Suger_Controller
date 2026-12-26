@@ -1,0 +1,16 @@
+Controller: P - Default pidtune
+Kp: 0.020587
+Ki: 0
+Kd: 0
+tau: 10 s
+alpha: 1
+Kc: 1
+
+Closed-loop stable: true
+Gain margin: 3.82338 (11.6489 dB)
+Phase margin: 60.0191 deg
+Unit-step ESS: 0.297845
+Unit-step ESS percent: 29.7845 %
+Rise time: 4.12087 s
+Settling time: 31.5172 s
+Overshoot: 31.6224 %

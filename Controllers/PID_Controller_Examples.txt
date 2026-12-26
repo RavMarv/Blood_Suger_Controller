@@ -1,0 +1,45 @@
+>> evaluate_PID_Controller(0.0195,0.00238,0.04)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0195
+				  Ki: 0.0024
+                  Kd: 0.0400
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: Inf
+              PM_deg: 64.9097
+                 Wcg: NaN
+                 Wcp: 0.2497
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 4.6682
+        SettlingTime: 15.2868
+            RiseTime: 5.5116
+
+>> evaluate_PID_Controller(0.0195,0.0025,0.0383)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0195
+                  Ki: 0.0025
+                  Kd: 0.0383
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: Inf
+              PM_deg: 62.2512
+                 Wcg: NaN
+                 Wcp: 0.2497
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 6.9987
+        SettlingTime: 16.7196
+            RiseTime: 5.3989

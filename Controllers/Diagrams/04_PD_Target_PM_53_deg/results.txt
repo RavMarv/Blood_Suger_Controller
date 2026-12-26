@@ -1,0 +1,16 @@
+Controller: PD - Target PM 53 deg
+Kp: 0.049524
+Ki: 0
+Kd: 0.13936
+tau: 10 s
+alpha: 1
+Kc: 1
+
+Closed-loop stable: true
+Gain margin: Inf (Inf dB)
+Phase margin: 53.0031 deg
+Unit-step ESS: 0.149901
+Unit-step ESS percent: 14.9901 %
+Rise time: 1.9514 s
+Settling time: 10.9977 s
+Overshoot: 23.7301 %

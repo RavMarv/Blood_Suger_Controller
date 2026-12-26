@@ -1,0 +1,71 @@
+#P:
+#0<k<0.07871
+
+k_crit = 0.0781
+
+for k = 0.95 * k_crit:
+ess: 10.46%
+Overshoot: 84.6266
+RiseTime: 2.1852
+SettlingTime: 692.4992
+
+
+for k= 0.02
+ess = 30.39%
+Overshoot = 30.7506
+RiseTime: 4.1810
+SettlingTime: 31.6629
+
+for k = 0.05 * k_crit:
+ess = 68.93%
+Overshoot = 3.4016
+RiseTime: 8.8040
+SettlingTime: 23.3237
+
+
+another option:
+
+
+ans = 
+
+  struct with fields:
+
+                   K: 0.0231
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+                 Ess: 0.2743
+          EssPercent: 27.4332
+    OvershootPercent: 35.2359
+        SettlingTime: 37.0347
+            RiseTime: 3.8891
+               GM_dB: 10.6486
+                  PM: 52.9182
+
+
+
+ans = 
+
+  struct with fields:
+
+                   K: 0.0200
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+                 Ess: 0.3039
+          EssPercent: 30.3930
+    OvershootPercent: 30.7506
+        SettlingTime: 31.6629
+            RiseTime: 4.1810
+               GM_dB: 11.9002
+                  PM: 61.9011
+				  
+				  
+#PI:
+
+#0<Kp<0.07871
+# Ki < c(0.31356782 -c)/(1.0014)^2*3.5859
+# c =0.03131477+3.5859Kp.
+
+
+

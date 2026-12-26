@@ -1,0 +1,136 @@
+> evaluate_PI_Controller(0.0101,0.00124) #MATLAB OPTIMUM PM >=60
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0101
+                  Ki: 0.0012
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 13.8123
+              PM_deg: 60.1337
+                 Wcg: 0.4568
+                 Wcp: 0.1577
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 7.8370
+        SettlingTime: 34.9974
+            RiseTime: 7.7742
+
+>> evaluate_PI_Controller(0.00905,0.00143) #MATLAB OPTIMUM PM >=45 + 8 (reserve)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0091
+                  Ki: 0.0014
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 13.3554
+              PM_deg: 52.9476
+                 Wcg: 0.4267
+                 Wcp: 0.1578
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 15.2311
+        SettlingTime: 36.7342
+            RiseTime: 7.5679
+
+
+
+>> evaluate_PI_Controller(k_crit * 0.05,ki_crit * 0.205)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0039
+                  Ki: 6.9302e-04
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 19.8310
+              PM_deg: 70.1971
+                 Wcg: 0.4104
+                 Wcp: 0.0780
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 0
+        SettlingTime: 29.4672
+            RiseTime: 17.2825
+			
+-----------------------------------------
+>> evaluate_PI_Controller(kp, 0.01* ki_crit)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0200
+                  Ki: 6.0323e-05
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 11.8161
+              PM_deg: 61.2188
+                 Wcg: 0.5571
+                 Wcp: 0.2550
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 0
+        SettlingTime: 1.2838e+03
+            RiseTime: 6.8491
+
+>> evaluate_PI_Controller(kp, 0.05* ki_crit)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0200
+                  Ki: 3.0162e-04
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 11.4731
+              PM_deg: 58.4090
+                 Wcg: 0.5474
+                 Wcp: 0.2553
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 0
+        SettlingTime: 246.7209
+            RiseTime: 6.1892
+
+>> evaluate_PI_Controller(kp, 0.08* ki_crit)
+
+ans = 
+
+  struct with fields:
+
+                  Kp: 0.0200
+                  Ki: 4.8259e-04
+                   C: [1×1 tf]
+                   L: [1×1 tf]
+                   T: [1×1 tf]
+              Stable: 1
+               GM_dB: 11.2086
+              PM_deg: 56.2300
+                 Wcg: 0.5400
+                 Wcp: 0.2559
+                 Ess: 0
+          EssPercent: 0
+    OvershootPercent: 0.1757
+        SettlingTime: 149.3173
+            RiseTime: 5.8868
+
+>> 
